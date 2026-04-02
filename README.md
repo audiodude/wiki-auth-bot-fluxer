@@ -1,6 +1,6 @@
 # wikiauthbot-fluxer
 
-A [Fluxer](https://fluxer.app) port of [wikiauthbot-ng](https://github.com/wikimedia/wikiauthbot-ng), the authentication bot for Wikimedia communities. Links Fluxer accounts to Wikimedia accounts via OAuth2, manages roles based on wiki group membership, and provides whois/reverse-whois lookups.
+A [Fluxer](https://fluxer.app) port of [wikiauthbot-ng](https://github.com/fee1-dead/wikiauthbot-ng/), the authentication bot for Wikimedia communities. Links Fluxer accounts to Wikimedia accounts via OAuth2, manages roles based on wiki group membership, and provides whois/reverse-whois lookups.
 
 ## Prerequisites
 
