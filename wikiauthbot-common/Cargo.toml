@@ -1,0 +1,20 @@
+[package]
+name = "wikiauthbot-common"
+version.workspace = true
+rust-version.workspace = true
+edition.workspace = true
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+color-eyre.workspace = true
+tokio.workspace = true
+rand.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+tracing.workspace = true
+toml = { version = "0.9.9", default-features = false, features = ["parse", "serde"] }
+mwapi.workspace = true
+tracing-subscriber = { version = "0.3.18", features = ["env-filter"] }
+fluent.workspace = true
+unic-langid = { version = "0.9.4", features = ["macros"] }
